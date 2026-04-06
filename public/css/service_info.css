@@ -1,0 +1,15 @@
+.si-icon-wrap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    color: var(--primary);
+    pointer-events: none;
+    filter: drop-shadow(0 0 12px rgba(175, 255, 0, 0.35));
+}
+
+.si-icon-wrap svg {
+    opacity: 0.95;
+}
+
